@@ -15,6 +15,6 @@ jobs:
   update_nix_hashes:
     # !!! disabled
     if: ${{ false }}
-    uses: SpiralP/github-reusable-workflows/.github/workflows/update-nix-hashes.yml@59879f55c066bd413a27608d5a906b9762323974 # main
+    uses: SpiralP/github-reusable-workflows/.github/workflows/update-nix-hashes.yml@b22e26ebf420f720a803d0da2fd12d0220953db2 # main
     with:
       npm-attribute: node
