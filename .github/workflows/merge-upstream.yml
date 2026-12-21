@@ -15,6 +15,6 @@ permissions:
 
 jobs:
   merge_upstream:
-    uses: SpiralP/github-reusable-workflows/.github/workflows/merge-upstream.yml@1f73a1a1cfad1a82eaf69851961488d1b626a4eb # main
+    uses: SpiralP/github-reusable-workflows/.github/workflows/merge-upstream.yml@68e59c203be3457fb95eb2cb97b7a816fefb200a # main
     with:
       url: https://github.com/SpiralP/github-reusable-workflows.git
